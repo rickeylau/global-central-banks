@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-02T07:14:04+00:00",
+  "calendar_url": "https://raw.githubusercontent.com/rickeylau/global-central-banks/main/global-central-banks.ics",
+  "sha256": "8a61e17b17a57f8821472b4054ae13e12980d10a1a65a80849cfdbd31c4d7f94",
+  "event_count": 61,
+  "unique_uid_count": 61,
+  "events_today_or_later": 61,
+  "first_event_date": "2026-12-09",
+  "last_event_date": "2028-12-07",
+  "status": "ok",
+  "warnings": []
+}
